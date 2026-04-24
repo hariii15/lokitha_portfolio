@@ -4,12 +4,12 @@ const achievements = [
     {
         name: 'DecodeX',
         img: '/ac1.jpeg',
-        detail: 'participated in the decodex hackathon held at the dalmia institute of technology and management. and managed to come up as top 15 over 3000 teams'
+        detail: 'Participated in the DecodeX 2026 Hackathon held at N. L. Dalmia Institute of Management Studies and Research, and secured a position among the Top 15 teams out of 4500+ participants. Progressed to the final stages by clearing the Quiz and Case Documentation & Presentation rounds, applying data analytics techniques and structured problem-solving approaches. Competed in the 24-hour Grand Finale hackathon, demonstrating strong teamwork, analytical thinking, and the ability to perform effectively under pressure.'
     },
     {
-        name: 'Achievement Name 2',
+        name: 'LogicTrail - Virtual Treasure Hunt',
         img: '/ac2.jpeg',
-        detail: ''
+        detail: 'Secured 2nd position in a technology-themed Virtual Treasure Hunt at Karpagam College of Engineering, an interactive competition involving multiple problem-solving rounds. The challenge required identifying and connecting concepts related to programming languages, machine learning, and core technical domains through a series of clues and logical hints. Demonstrated strong analytical thinking, quick reasoning, and technical awareness while progressing through levels under time constraints.'
     },
     {
         name: 'Achievement Name 3',
@@ -19,7 +19,7 @@ const achievements = [
     {
         name: 'SAP Hackfest',
         img: '/ac4.jpeg',
-        detail: 'regional finalist in the sap hackfest conducted in ramakrishna institute of technology.'
+        detail: 'Selected as a Regional Finalist in the SAP Hackfest held at Sri Ramakrishna Engineering College, after being shortlisted at the college level for the regional round. Contributed to developing a product-oriented solution by applying design thinking, business strategy, and management concepts, emphasizing real-world impact beyond technology. Worked collaboratively in a team to ideate and pitch solutions, demonstrating strong problem-solving, teamwork, and entrepreneurial mindset.'
     },
 ];
 
